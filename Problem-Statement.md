@@ -4,7 +4,6 @@ Here is a link to the presentation for our problem statement: [Here](https://doc
 Here is a link to the document where we developed our problem statement: [Here](https://docs.google.com/document/d/1mWZHWV1vNy9-kyGhajdKbmMrWpx93rN1mPsgI-KUaJU/edit#)
 
 
-## Problem Statement Revisions:
-- We're good on time
-- We need to remake it because we focused too much on our contributions to the problem, and did not focus on the problem itself.
-- Our main problem: we need to find a way to accurately pay the farmers for their carbon. 
+## Problem Statement:
+
+Right now, Dr. McGrath’s carbon for cash project does not have a uniformed process to pay farmers and quantify carbon sequestration. We aim to create a dashboard that transforms measurements into accurate carbon payments that would standardize the process and allow for growth of the program. 
