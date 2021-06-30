@@ -5,4 +5,4 @@ Here is a link to the presentation for our problem statement: [Here](https://doc
 ## Notes on presentation:
 - Were good on time
 - We need to remake it because we focused too much on our contributions to the problem, and did not focus on the problem itself.
-- We need to find a way to accurately pay the farmers for their carbon. 
+- Our main problem: we need to find a way to accurately pay the farmers for their carbon. 
