@@ -6,7 +6,7 @@ Sewanee is in collaboration with the Haitian organization, _Zanmi Agrikol_, to i
 
 
 
-# Project contributes:
+# Project contributors:
 - Nika Gorski C'22
 - Caroline Willett C'23
 - Kate Baker C'22
