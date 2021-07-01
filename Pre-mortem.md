@@ -29,14 +29,13 @@ Cannot contact or have a hard time talking with Dr. McGrath → did not create a
 
 not understanding each other’s skillsets → did not communicate with one another upfront or were not honest
 
-## Other bad things:
+## Additional Errors :
 Having different levels of skill → unable to work efficiently
 
 One of us dips or gives up and loses motivation → not doing self-care
 
 Faulty internet or devices → not showing up early enough to check devices
 
-Coffee spills on laptop --
 
 
 
