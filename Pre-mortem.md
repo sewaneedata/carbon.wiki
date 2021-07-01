@@ -4,37 +4,39 @@ Here is the link for the Pre-mortem: [Here](https://docs.google.com/presentation
 
 # Pre-Mortems:
 
+A list of everything that could go wrong, generated from a brainstorming session wherein every member of the group “assumed” that the project will be a failure and generated reasons for why it failed.
+
 ## Time management
 We do not finish because of poor time management
 
 ## Data Errors/ User malfunctions :
 
-Incorrect answers and data or code doesn’t run (dashboard doesn’t work) → not checking data as we go
+Incorrect answers and data or code doesn’t run (dashboard doesn’t work) → Not checking data as we go
 
-We can’t get shiny app or other R related code, Github to work → not checking code as we go or being careful
+We can’t get shiny app or other R related code, Github to work → Not checking code as we go or being careful
 
-We pick the wrong allometric equation → not checking with client
+We pick the wrong allometric equation → Not confirming with client
 
-Use wrong conversion → not being careful and checking our work
+Use wrong conversion → Not being attentive and checking our work
 
-Lose raw data → didn’t back up data or keep the raw data
+Lose raw data → Didn’t back up data or keep the raw data
 
 ## Communication Inefficiencies:
-Create an undesired format or end product for Dr. McGrath → not communicating with DM
-Team beef → not being considerate or talking through problems
+Create an undesired format or end product for Dr. McGrath → Not communicating with Dr. McGrath
 
-We don’t know when to ask for help from the Brewsters → cuz we r ignorant sons of bishes
+Team conflict → Not being considerate or talking through problems
 
-Cannot contact or have a hard time talking with Dr. McGrath → did not create a good line of communication with DM or a weekly meeting time
+We don’t ask for help from the Ben and Joe Brew → We are timid 
 
-not understanding each other’s skillsets → did not communicate with one another upfront or were not honest
+Cannot contact or have a hard time talking with Dr. McGrath → Did not create a good line of communication with Dr. McGrath or a weekly meeting time
 
-## Additional Errors :
-Having different levels of skill → unable to work efficiently
+Not understanding each other’s skillsets → Did not communicate with one another upfront and not honest
 
-One of us dips or gives up and loses motivation → not doing self-care
+## Additional Errors 
 
-Faulty internet or devices → not showing up early enough to check devices
+Someone loses motivation → Not taking care of ourselves
+
+Faulty internet or devices → Not showing up early enough to check devices and internet connection
 
 
 
