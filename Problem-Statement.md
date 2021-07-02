@@ -6,4 +6,4 @@ Here is a link to the document where we developed our problem statement: [Here](
 
 ## Problem Statement:
 
-The carbon for cash project does not have a uniformed process to pay farmers and quantify carbon sequestration. We aim to create a dashboard that transforms data collections into accurate carbon payments that would standardize the process and allow for growth of the program.  
+The Carbon for Cash project needs a uniform process to pay farmers and to quantify carbon sequestration. We will create a dashboard that transforms measurements into accurate carbon payments that will standardize the process and allow for growth of the program. 
