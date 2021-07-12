@@ -1,9 +1,10 @@
+This page summarizes our data available for analysis while explaining the data provenance.
+
+***
 **Data Provenance**
 
 - Datasets shared with us by Dr. McGrath
 - Measurements conducted by student volunteers or farmers and input by Dr. McGrath or Rehan Ali 
-
-***
 
 **Summary of the datasets available for analysis**
 
