@@ -4,7 +4,7 @@ Sewanee is in collaboration with the Haitian organization, _Zanmi Agrikol_, to i
 
 
 # Final Product
-Here is the link to our final dashboard: [Here](https://zanmikafe.shinyapps.io/carbon/)
+Here is the link to our final dashboard: [Here](https://datalabprojects.sewanee.edu/carbon/)
 
 
 # Project contributors:
